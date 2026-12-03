@@ -28,7 +28,7 @@ project:
   license: MIT
 classification:
   arxiv: [math.CO]
-  msc2020: [15A15, 05B20, 15B36, 51E15]
+  msc2020: ["15A15", "05B20", "15B36", "51E15"]
 sources:
   - title: "Projective-plane determinant bounds for sparse binary matrices"
     type: paper
