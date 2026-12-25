@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "source": "hexagon",
+      "id": "2610.00457",
+      "version": 2,
+      "scope": "Binary square matrices, integer density parameters 3 through 14. Equality uses the Lean row-class predicate PlaneComponents. The external existence and nonexistence results for particular plane orders are outside this map.",
+      "results": [
+        {
+          "label": "Corollary 2 (density three)",
+          "declaration": "SparseDeterminant.bruhn_rautenbach",
+          "source_path": "Solution.lean",
+          "source_line": 73,
+          "note": "At most 3n ones implies the Bruhn-Rautenbach bound 24^(n/7)."
+        },
+        {
+          "label": "Corollary 2 (budget)",
+          "declaration": "SparseDeterminant.det_le_budget",
+          "source_path": "Solution.lean",
+          "source_line": 41,
+          "note": "Bound at a total budget of rn ones, with no per-row constraint."
+        },
+        {
+          "label": "Theorem 1, equation (1)",
+          "declaration": "SparseDeterminant.det_le_all_count",
+          "source_path": "Solution.lean",
+          "source_line": 34,
+          "note": "Exponential bound using the actual number of ones, including above the reference budget."
+        },
+        {
+          "label": "Corollary 2 (strictness)",
+          "declaration": "SparseDeterminant.det_lt_budget_of_not_dvd",
+          "source_path": "Solution.lean",
+          "source_line": 48,
+          "note": "Strict inequality under the budget if r^2-r+1 does not divide n."
+        },
+        {
+          "label": "Theorem 1 (slope)",
+          "declaration": "SparseDeterminant.slope_pos",
+          "source_path": "Solution.lean",
+          "source_line": 30,
+          "note": "Positivity of the coefficient of the edge-count deviation, proved for real r > 2."
+        },
+        {
+          "label": "Theorem 1 (equality)",
+          "declaration": "SparseDeterminant.det_eq_all_count_iff",
+          "source_path": "Solution.lean",
+          "source_line": 83,
+          "note": "Row-class characterization of equality in the all-count inequality."
+        },
+        {
+          "label": "Corollary 2 (equality via Theorem 1)",
+          "declaration": "SparseDeterminant.det_eq_budget_iff",
+          "source_path": "Solution.lean",
+          "source_line": 91,
+          "note": "Row-class characterization of equality under the budget."
+        }
+      ]
+    },
+    {
+      "source": "hexagon",
+      "id": "2610.00457",
+      "version": 1,
+      "scope": "Binary square matrices, integer density parameters 3 through 14. Equality uses the Lean row-class predicate PlaneComponents. The external existence and nonexistence results for particular plane orders are outside this map.",
+      "results": [
+        {
+          "label": "Corollary 2 (density three)",
+          "declaration": "SparseDeterminant.bruhn_rautenbach",
+          "source_path": "Solution.lean",
+          "source_line": 73,
+          "note": "At most 3n ones implies the Bruhn-Rautenbach bound 24^(n/7)."
+        },
+        {
+          "label": "Corollary 2 (budget)",
+          "declaration": "SparseDeterminant.det_le_budget",
+          "source_path": "Solution.lean",
+          "source_line": 41,
+          "note": "Bound at a total budget of rn ones, with no per-row constraint."
+        },
+        {
+          "label": "Theorem 1, equation (1)",
+          "declaration": "SparseDeterminant.det_le_all_count",
+          "source_path": "Solution.lean",
+          "source_line": 34,
+          "note": "Exponential bound using the actual number of ones, including above the reference budget."
+        },
+        {
+          "label": "Corollary 2 (strictness)",
+          "declaration": "SparseDeterminant.det_lt_budget_of_not_dvd",
+          "source_path": "Solution.lean",
+          "source_line": 48,
+          "note": "Strict inequality under the budget if r^2-r+1 does not divide n."
+        },
+        {
+          "label": "Theorem 1 (slope)",
+          "declaration": "SparseDeterminant.slope_pos",
+          "source_path": "Solution.lean",
+          "source_line": 30,
+          "note": "Positivity of the coefficient of the edge-count deviation, proved for real r > 2."
+        },
+        {
+          "label": "Theorem 1 (equality)",
+          "declaration": "SparseDeterminant.det_eq_all_count_iff",
+          "source_path": "Solution.lean",
+          "source_line": 83,
+          "note": "Row-class characterization of equality in the all-count inequality."
+        },
+        {
+          "label": "Corollary 2 (equality via Theorem 1)",
+          "declaration": "SparseDeterminant.det_eq_budget_iff",
+          "source_path": "Solution.lean",
+          "source_line": 91,
+          "note": "Row-class characterization of equality under the budget."
+        }
+      ]
+    }
+  ]
+}
